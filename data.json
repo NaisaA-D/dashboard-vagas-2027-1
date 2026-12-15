@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "15/12/2026 09:46",
+  "lastUpdated": "15/12/2026 10:16",
   "vagasList": [
     {
       "Curso": "Administração (Bacharelado)",
@@ -502,7 +502,7 @@
       "Turma 2": "",
       "Limite de alunos na turma": 53,
       "Observação": "1 transferência calouro noturno p/ matutino",
-      "Cancelamentos Vestibular": 0,
+      "Cancelamentos Vestibular": 2,
       "Cancelamentos CEBAS": "",
       "Pré+Matriculados Vestibular": 41,
       "Pré+Matriculados CEBAS": "",
@@ -538,8 +538,8 @@
       "Vagas Restantes": 0,
       "Limite de alunos na sala/turma": 53,
       "Limite Turma": 53,
-      "Cancelamento Vestibular": 0,
-      "Cancelados": 0
+      "Cancelamento Vestibular": 2,
+      "Cancelados": 2
     },
     {
       "Curso": "Ciência da Computação (Bacharelado)",
@@ -3652,7 +3652,7 @@
       "Turma 2": "",
       "Limite de alunos na turma": 2852,
       "Observação": "",
-      "Cancelamentos Vestibular": 12,
+      "Cancelamentos Vestibular": 14,
       "Cancelamentos CEBAS": 0,
       "Pré+Matriculados Vestibular": 991,
       "Pré+Matriculados CEBAS": 0,
@@ -3688,11 +3688,11 @@
       "Vagas Restantes": 0,
       "Limite de alunos na sala/turma": 2852,
       "Limite Turma": 2852,
-      "Cancelamento Vestibular": 12,
-      "Cancelados": 12
+      "Cancelamento Vestibular": 14,
+      "Cancelados": 14
     },
     {
-      "Curso": "Ultima atualização: 15/12/2026 09:35:31",
+      "Curso": "Ultima atualização: 15/12/2026 09:50:54",
       "Período": "",
       "Vagas Vestibular": "Vestibular / Comercial",
       "Vagas CEBAS": "",
@@ -3742,11 +3742,11 @@
       "Turma 2": "",
       "Limite de alunos na turma": 0,
       "Observação": "",
-      "Cancelamentos Vestibular": 12,
+      "Cancelamentos Vestibular": 14,
       "Cancelamentos CEBAS": "",
       "Pré+Matriculados Vestibular": 991,
       "Pré+Matriculados CEBAS": "",
-      "curso": "Ultima atualização: 15/12/2026 09:35:31",
+      "curso": "Ultima atualização: 15/12/2026 09:50:54",
       "turno": "",
       "vagasVestibular": 0,
       "inscritosVestibular": 0,
@@ -3778,8 +3778,8 @@
       "Vagas Restantes": 0,
       "Limite de alunos na sala/turma": 0,
       "Limite Turma": 0,
-      "Cancelamento Vestibular": 12,
-      "Cancelados": 12
+      "Cancelamento Vestibular": 14,
+      "Cancelados": 14
     }
   ]
 }
