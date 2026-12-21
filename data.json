@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "21/12/2026 08:16",
+  "lastUpdated": "21/12/2026 09:16",
   "vagasList": [
     {
       "Curso": "Administração (Bacharelado)",
@@ -1540,11 +1540,11 @@
       "Transferência Interna": 0,
       "Vagas Total": 50,
       "Mensalidade (Integral)": 1535.62,
-      "Desconto Mensalidade": "Bolsa FSA 35%",
-      "Desconto Matrícula": 0.5,
+      "Desconto Mensalidade": "Bolsa FSA 50%",
+      "Desconto Matrícula": 0.6,
       "Cupom de desconto": "VEMPRAFSA12.12",
-      "Mensalidade (com desconto)": 998.1529999999999,
-      "Valor da Matrícula": 767.81,
+      "Mensalidade (com desconto)": 767.81,
+      "Valor da Matrícula": 614.2479999999999,
       "Inscrições (vestibular)": 15,
       "Inscrições (CEBAS)": "",
       "Inscrições (total)": 15,
@@ -3692,7 +3692,7 @@
       "Cancelados": 17
     },
     {
-      "Curso": "Ultima atualização: 21/12/2026 08:09:53",
+      "Curso": "Ultima atualização: 21/12/2026 08:18:18",
       "Período": "",
       "Vagas Vestibular": "Vestibular / Comercial",
       "Vagas CEBAS": "",
@@ -3746,7 +3746,7 @@
       "Cancelamentos CEBAS": "",
       "Pré+Matriculados Vestibular": 1034,
       "Pré+Matriculados CEBAS": "",
-      "curso": "Ultima atualização: 21/12/2026 08:09:53",
+      "curso": "Ultima atualização: 21/12/2026 08:18:18",
       "turno": "",
       "vagasVestibular": 0,
       "inscritosVestibular": 0,
